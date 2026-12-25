@@ -1,0 +1,16 @@
+{
+  "name": "Ultimi Eroi",
+  "short_name": "Ultimi Eroi",
+  "description": "Gioco d'azione in pixel art: Kael e gli ultimi eroi contro i Draghi Viola.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b0710",
+  "theme_color": "#0b0710",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
